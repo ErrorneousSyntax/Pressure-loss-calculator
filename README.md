@@ -1,0 +1,1 @@
+Designed and written for pressure loss calculations across pipelines, specifically for the Thermofluids module taught at Imperial College London Dyson school of Design Engineering's thermofluids module (2026)
